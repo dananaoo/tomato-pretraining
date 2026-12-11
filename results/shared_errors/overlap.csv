@@ -1,0 +1,9 @@
+quantity,value
+images,671.0
+non-blight images,489.0
+misclassified by all three models,459.0
+misclassified by all three with the same wrong class,181.0
+  ...of which that class is Early or Late blight,177.0
+non-blight leaves called blight by at least one model,478.0
+non-blight leaves called blight by all three models,352.0
+  ...as a share of those called blight by at least one model (%),73.6

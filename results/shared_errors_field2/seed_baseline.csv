@@ -1,0 +1,7 @@
+comparison,pairs,mean kappa,mean same prediction (%)
+Pretrained: seed vs seed,3,0.590556189350591,77.66927083333334
+Scratch: seed vs seed,3,0.5891430966921231,81.38020833333334
+Small CNN: seed vs seed,3,0.6926612036736389,85.22135416666666
+Pretrained vs Scratch: seed vs seed,9,0.12882238511534366,54.470486111111114
+Pretrained vs Small CNN: seed vs seed,9,0.15236825129845963,50.54253472222222
+Scratch vs Small CNN: seed vs seed,9,0.16029148142430902,46.07204861111111

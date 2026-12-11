@@ -1,0 +1,13 @@
+run_name,model,fraction,seed,test_set,corruption,severity,n_images,n_classes,acc,macro_f1
+resnet_pre_frac100_seed0,resnet_pre,100,0,pv_test,,,2716,10,0.98895,0.98486
+resnet_pre_frac100_seed1,resnet_pre,100,1,pv_test,,,2716,10,0.98822,0.98545
+resnet_pre_frac100_seed2,resnet_pre,100,2,pv_test,,,2716,10,0.98969,0.98574
+resnet_pre_frac100_seed0,resnet_pre,100,0,plantdoc,,,671,8,0.23696,0.17297
+resnet_pre_frac100_seed1,resnet_pre,100,1,plantdoc,,,671,8,0.2608,0.19325
+resnet_pre_frac100_seed2,resnet_pre,100,2,plantdoc,,,671,8,0.24739,0.19034
+resnet_pre_frac100_seed0,resnet_pre,100,0,pv_test,background,2,2716,10,0.98454,0.98046
+resnet_pre_frac100_seed1,resnet_pre,100,1,pv_test,background,2,2716,10,0.98527,0.98068
+resnet_pre_frac100_seed2,resnet_pre,100,2,pv_test,background,2,2716,10,0.98454,0.97935
+resnet_pre_frac100_seed0,resnet_pre,100,0,field2,,,512,6,0.1582,0.13562
+resnet_pre_frac100_seed1,resnet_pre,100,1,field2,,,512,6,0.18164,0.16017
+resnet_pre_frac100_seed2,resnet_pre,100,2,field2,,,512,6,0.17773,0.15209

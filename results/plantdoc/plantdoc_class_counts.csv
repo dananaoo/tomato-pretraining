@@ -1,0 +1,11 @@
+label,pv_class,plantdoc_folder,raw,after_manual,final
+0,Bacterial spot,Tomato leaf bacterial spot,110,100,95
+1,Early blight,Tomato Early blight leaf,88,84,77
+2,Late blight,Tomato leaf late blight,111,110,105
+3,Leaf mold,Tomato mold leaf,91,87,87
+4,Septoria leaf spot,Tomato Septoria leaf spot,151,142,131
+5,Spider mites,Tomato two spotted spider mites leaf,2,0,0
+6,Target spot,— (нет в PlantDoc),0,0,0
+7,Yellow Leaf Curl Virus,Tomato leaf yellow virus,76,67,65
+8,Mosaic virus,Tomato leaf mosaic virus,54,52,51
+9,Healthy,Tomato leaf,63,60,60

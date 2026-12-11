@@ -1,0 +1,10 @@
+run_name,model,fraction,seed,test_set,corruption,severity,n_images,n_classes,acc,macro_f1
+small_cnn_frac100_seed0,small_cnn,100,0,pv_test,,,2716,10,0.9827,0.97735
+small_cnn_frac100_seed1,small_cnn,100,1,pv_test,,,2716,10,0.98711,0.98361
+small_cnn_frac100_seed2,small_cnn,100,2,pv_test,,,2716,10,0.98895,0.98576
+small_cnn_frac100_seed0,small_cnn,100,0,plantdoc,,,671,8,0.20119,0.12569
+small_cnn_frac100_seed1,small_cnn,100,1,plantdoc,,,671,8,0.19225,0.13152
+small_cnn_frac100_seed2,small_cnn,100,2,plantdoc,,,671,8,0.18331,0.11946
+small_cnn_frac100_seed0,small_cnn,100,0,field2,,,512,6,0.28906,0.21423
+small_cnn_frac100_seed1,small_cnn,100,1,field2,,,512,6,0.23242,0.18033
+small_cnn_frac100_seed2,small_cnn,100,2,field2,,,512,6,0.20312,0.13918

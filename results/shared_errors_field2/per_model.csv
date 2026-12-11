@@ -1,0 +1,4 @@
+model,accuracy,errors,% of all images predicted blight,non-blight leaves called blight,% of non-blight leaves called blight
+Pretrained,0.16796875,426,96.2890625,372,95.38461538461539
+Scratch,0.1015625,460,97.0703125,384,98.46153846153847
+Small CNN,0.228515625,395,93.5546875,360,92.3076923076923

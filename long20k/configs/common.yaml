@@ -1,0 +1,56 @@
+data:
+  img_size: 128
+  normalize: imagenet
+  train_aug:
+    hflip_p: 0.5
+    rotation_deg: 15
+    color_jitter:
+      brightness: 0.2
+      contrast: 0.2
+      saturation: 0.2
+      hue: 0.02
+  eval_aug: none
+  batch_size: 64
+  num_workers: 2
+  class_weights: splits/class_weights.json
+loss: weighted_cross_entropy
+optim:
+  name: adamw
+  lr: null
+  weight_decay: 0.0001
+  betas:
+  - 0.9
+  - 0.999
+schedule:
+  warmup_steps: 100
+  type: cosine
+train:
+  max_steps: 20000
+  eval_every_steps: 100
+  min_steps: 1000
+  patience_evals: 8
+  amp: true
+  grad_clip_norm: null
+  checkpoint: best_val_loss
+tuning:
+  lr_grid:
+  - 0.0001
+  - 0.0003
+  - 0.001
+  - 0.003
+  fractions:
+  - 10
+  - 100
+  seed: 100
+  select_by: val_macro_f1
+final:
+  seeds:
+  - 0
+  - 1
+  - 2
+  fractions:
+  - 1
+  - 5
+  - 10
+  - 25
+  - 100

@@ -1,0 +1,10 @@
+model,true class,predicted as,% of true class,images
+Scratch 5%,Target spot,Spider mites,17.6,111
+Scratch 5%,Early blight,Late blight,16.9,76
+Scratch 5%,Leaf mold,Septoria,14.8,63
+Pretrained 5%,Early blight,Target spot,8.2,37
+Pretrained 5%,Target spot,Spider mites,8.1,51
+Pretrained 5%,Early blight,Septoria,6.9,31
+Best (resnet_pre_frac100_seed2),Early blight,Target spot,2.0,3
+Best (resnet_pre_frac100_seed2),Early blight,Septoria,1.3,2
+Best (resnet_pre_frac100_seed2),Late blight,Early blight,0.7,2

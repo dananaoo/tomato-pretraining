@@ -1,0 +1,19 @@
+path,reason
+"Tomato___Bacterial_spot/7d5c4263-84e6-40c1-ac2d-bb9bfae35890___UF.GRC_BS_Lab Leaf 0905.JPG",mask_fraction_0.97
+"Tomato___Bacterial_spot/a5742cd1-e1a5-4967-a136-c9a2db864fe3___UF.GRC_BS_Lab Leaf 8982.JPG",mask_fraction_0.97
+"Tomato___Late_blight/08593ca1-a595-44d1-8052-3d1430f305d3___GHLB2 Leaf 8579.JPG",mask_fraction_0.97
+"Tomato___Late_blight/0dc24e61-c636-49e4-9a3d-3aa9a0efb429___GHLB2ES Leaf 69.JPG",mask_fraction_0.97
+"Tomato___Late_blight/1905cdb8-1725-4386-9d49-59f47c3e4a1b___GHLB2ES Leaf 65.JPG",mask_fraction_0.97
+"Tomato___Late_blight/4648b0c8-1c09-4cb9-b0dc-67515432d802___GHLB2ES Leaf 69.3.JPG",mask_fraction_0.97
+"Tomato___Late_blight/a07a8ed5-dbed-4299-96ef-18bc1ffcab3b___GHLB2 Leaf 68.JPG",mask_fraction_0.97
+"Tomato___Late_blight/b657dc7a-df76-40e1-bc87-2d61b81040a8___GHLB Leaf 27.1 Day 12.JPG",mask_fraction_0.97
+"Tomato___Late_blight/bbe6db0b-868d-4ca4-b8c7-f274b89dd9c8___GHLB2 Leaf 68.1.JPG",mask_fraction_0.97
+"Tomato___Late_blight/c61bce34-b48f-4042-9ca6-f0287ecc3509___RS_Late.B 6970.JPG",mask_fraction_0.97
+"Tomato___Late_blight/dbedc9c1-d7f8-4eef-b4bf-d36689c57c60___GHLB Leaf 27 Day 12.JPG",mask_fraction_0.97
+"Tomato___Septoria_leaf_spot/85bec8de-5658-4162-8755-6ff26766a07d___Matt.S_CG 2724.JPG",mask_fraction_0.02
+"Tomato___Septoria_leaf_spot/8b9ca191-719d-40cf-9077-89d9534dee6b___JR_Sept.L.S 8457.JPG",mask_fraction_0.01
+"Tomato___Spider_mites Two-spotted_spider_mite/0db2da38-8650-461a-a785-814cc442f44d___Com.G_SpM_FL 1378.JPG",no_segmented_file
+"Tomato___Tomato_Yellow_Leaf_Curl_Virus/4361805d-f37f-41e3-8341-a2a76fb22bc4___UF.GRC_YLCV_Lab 01385.JPG",mask_fraction_0.97
+"Tomato___Tomato_Yellow_Leaf_Curl_Virus/459c7e33-9780-4af1-b373-5ec67bdde2c1___UF.GRC_YLCV_Lab 02897.JPG",mask_fraction_0.97
+"Tomato___Tomato_Yellow_Leaf_Curl_Virus/5a1ad8fc-0125-46fd-bd87-26b2294633c3___UF.GRC_YLCV_Lab 08528.JPG",mask_fraction_0.97
+"Tomato___Tomato_Yellow_Leaf_Curl_Virus/97c12f01-9f88-4895-b0da-90c882f3f79a___UF.GRC_YLCV_Lab 01588.JPG",mask_fraction_0.02

@@ -1,0 +1,672 @@
+path,true,Pretrained,Scratch,Small CNN,all three call it blight,non-blight true class
+train/Tomato Early blight leaf/100_46341.jpg,Early blight,Early blight,Late blight,Late blight,False,False
+train/Tomato Early blight leaf/1058_0.jpeg?itok=OQkdtxgv.jpg,Early blight,Early blight,Early blight,Late blight,False,False
+train/Tomato Early blight leaf/126689-004-D622CD2F.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/1576389-early%20blight%20symptoms.jpg,Early blight,Early blight,Late blight,Late blight,False,False
+train/Tomato Early blight leaf/20020531-early%20blight%20%20starts%20on%20lower%20leaves.jpg,Early blight,Early blight,Bacterial spot,Early blight,False,False
+train/Tomato Early blight leaf/20080526-_DSC4211.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/2373320.jpg,Early blight,Late blight,Early blight,Bacterial spot,False,False
+train/Tomato Early blight leaf/30053_original.jpg,Early blight,Late blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/3606630.jpg,Early blight,Late blight,Late blight,Late blight,False,False
+train/Tomato Early blight leaf/5086-early.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/8%20mistakes%204.jpg,Early blight,Late blight,Late blight,Late blight,False,False
+train/Tomato Early blight leaf/8950022d45978228d5e44a35183efdb9--tomatoes-dyi.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/BCH%20medium%20thumbnail%20for%20upload%20%2836%29.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/Diseased-Tomato-Plant.jpg,Early blight,Late blight,Late blight,Late blight,False,False
+train/Tomato Early blight leaf/EBTomato.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/Early+Blight+-+Tomatoes.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/Early-bligh_t.jpg,Early blight,Late blight,Late blight,Late blight,False,False
+train/Tomato Early blight leaf/Early-blight-660x440.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/Early_Blight_of_Tomato1687.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/Early_blight_1.jpg?1376579808.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/FS547-2-big.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/IMG_0591.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/IMG_2436w.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/Original_e-blight.JPG.rend.hgtvcom.966.725.jpeg.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/Tomato%20early%20blight%20target%20like%20leaf%20spot.jpg,Early blight,Late blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/Tomato-Alternaria-Early-Blight.jpg,Early blight,Late blight,Late blight,Bacterial spot,False,False
+train/Tomato Early blight leaf/Tomato-Early-Blight-Leaf-Examples-Cornell-University.jpg,Early blight,Septoria leaf spot,Leaf mold,Leaf mold,False,False
+train/Tomato Early blight leaf/Tomato-Early-Blight-Leaves-Cornell-University.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/Tomato-Early-Blight-e1513806873934.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/Tomato-Early-Blight.jpg,Early blight,Late blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/Tomato-blight-large.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/Tomato-diseases-prevention-treatment.-Early-blight..jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/Tomato-early-blight_1_1-12wmver.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/august-11-early-leaf-blight-single-leaf.jpg,Early blight,Early blight,Early blight,Bacterial spot,False,False
+train/Tomato Early blight leaf/blog_early_blight_628.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/confused-bacterial-canker-early-blight-zoom.JPG.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/droppedImage_3-1.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/dscn3168.jpg,Early blight,Late blight,Late blight,Bacterial spot,False,False
+train/Tomato Early blight leaf/ealryblight.jpg,Early blight,Bacterial spot,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/early%20blight%20%283%29.jpg?itok=UMYWI0xr.jpg,Early blight,Late blight,Late blight,Late blight,False,False
+train/Tomato Early blight leaf/early%20blight%20%284%29.jpg?itok=gfK5C193.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/early-blight-2x.jpg,Early blight,Late blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/early-blight-closeup-sm.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/early-blight-in-high-tunnel-tomatoes-19tm74h.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/early-blight-in-tomatoes.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/early-blight-of-tomato-tomato-1.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-BH3TH0.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-BY9J8R.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/early-blight1.jpg,Early blight,Late blight,Late blight,Late blight,False,False
+train/Tomato Early blight leaf/early-tomato-blight.jpg,Early blight,Late blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/early_blight_spots_l.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/early_blight_tomato.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/earlyblightpotato.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/earlyblightresize.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/earlyblighttomato.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/ebleafb.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/eblight5.jpg,Early blight,Late blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/gn201410308259997ar-jpg.jpg,Early blight,Late blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/halleck_tomato_earlyblight__inline-half.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/p1020083cs.jpg,Early blight,Late blight,Late blight,Late blight,False,False
+train/Tomato Early blight leaf/spotonleaf1.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/tomato-blight-phytophthora-infestans-early-stages-on-tomato-plant-b5n952.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/tomato-blight-soil-treatment-early-tomato-blight-in-a-microcosm-lower-leaves-curl-up-and-die-bulls-eye-lesions-tomato-fungus-soil-treatment.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/tomato-early-blight-1.jpg,Early blight,Early blight,Late blight,Early blight,False,False
+train/Tomato Early blight leaf/tomato_early-blight_02_zoom.jpg,Early blight,Septoria leaf spot,Leaf mold,Leaf mold,False,False
+train/Tomato Early blight leaf/tomato_early-blight_03_zoom.jpg,Early blight,Late blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/tomato_q1hq-early-blight-5052_zoom.jpg,Early blight,Early blight,Late blight,Bacterial spot,False,False
+train/Tomato Early blight leaf/tomatoearlyblight.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+train/Tomato Early blight leaf/web1_copy_early-blight-6-_0.jpg,Early blight,Late blight,Early blight,Early blight,False,False
+train/Tomato Septoria leaf spot/128110613-56a6d3633df78cf7729070ad.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/140714+%2811%29.JPG.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/1b.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/1c421500ddd390c90596ad2cf12d5429.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/2010-jul-5-jul-9-03.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/2014-08-27%2B-%2BCloser%2BView%2Bof%2BSeptoria%2BLeaf%2BSpot.jpg,Septoria leaf spot,Leaf mold,Leaf mold,Late blight,False,True
+train/Tomato Septoria leaf spot/20809116-standard.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/28018723549_3a16c1467b_b.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/32-Septoria-leaf-spot.jpg,Septoria leaf spot,Septoria leaf spot,Healthy,Early blight,False,True
+train/Tomato Septoria leaf spot/3893.jpg,Septoria leaf spot,Septoria leaf spot,Leaf mold,Bacterial spot,False,True
+train/Tomato Septoria leaf spot/4853086777_bc41d29801.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/49-Septoria-leaf-spot.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/5008922249_880e15c21f.jpg,Septoria leaf spot,Early blight,Early blight,Late blight,True,True
+train/Tomato Septoria leaf spot/5315825271570432-600x272.jpeg.jpg,Septoria leaf spot,Septoria leaf spot,Late blight,Early blight,False,True
+train/Tomato Septoria leaf spot/5315825271570432.jpeg.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/5336411888680960-600x272.jpeg.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/5454635393351680.jpeg.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/5516100468998144-600x272.jpeg.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/5516100468998144.jpeg.jpg,Septoria leaf spot,Early blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/5579e3247db73.image.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/5775225744523264-600x272.jpeg.jpg,Septoria leaf spot,Late blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/5775225744523264.jpeg.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/5866245865865216.jpeg.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/5c77186a4ea326e5495c9d03cd89ce16.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/6+1+09+019.jpg,Septoria leaf spot,Early blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/6078710516023296-600x272.jpeg.jpg,Septoria leaf spot,Septoria leaf spot,Late blight,Early blight,False,True
+train/Tomato Septoria leaf spot/6078710516023296.jpeg.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/6134794031202304-600x272.jpeg.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/6242739939180544.jpeg.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/6336392950972416.jpeg.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/66e7583ebe11cf0bd06435e4167bd4fd.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/Bean-rust-on-leaves.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/EPP-7625Fig-5-143x300.jpg,Septoria leaf spot,Septoria leaf spot,Septoria leaf spot,Septoria leaf spot,False,True
+train/Tomato Septoria leaf spot/IMG_0312_original.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/IMG_0863_1500x1500%253E.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/IMG_3175.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/IMG_4452_1500x1500%253E.JPG?1407883119.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/Leaf%20spot.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/PHOTO_1333642732277.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/PHOTO_1333642740144.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/Septoria%2Bleaf%2Bspot.tomato.JPG.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/Septoria-461x346.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/Septoria-Tomato.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/Septoria-leaf-spot-hc.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/SeptoriaLeaf_T3.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/SeptoriaTomato-B.jpg,Septoria leaf spot,Septoria leaf spot,Bacterial spot,Bacterial spot,False,True
+train/Tomato Septoria leaf spot/Septoria_Leaf_Spot.jpg,Septoria leaf spot,Septoria leaf spot,Leaf mold,Leaf mold,False,True
+train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato186.jpg,Septoria leaf spot,Late blight,Late blight,Bacterial spot,False,True
+train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato187.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato2241-450x300.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/Septoria_leaf_spot_tomato.jpg,Septoria leaf spot,Septoria leaf spot,Late blight,Late blight,False,True
+train/Tomato Septoria leaf spot/Septoria_tomato_Margaret%20B_p8170755_0002_25004.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/Tom_Sept1.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/Tom_Sept4.jpg,Septoria leaf spot,Septoria leaf spot,Healthy,Healthy,False,True
+train/Tomato Septoria leaf spot/Tomato+leaf+spot2.jpg,Septoria leaf spot,Late blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG?1472858324.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/Tomato_Septoria_Leaf_Spot.jpg,Septoria leaf spot,Late blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/b6ca3f80-cc10-4d4f-be0d-771deb9a4969.jpeg.jpg,Septoria leaf spot,Late blight,Late blight,Bacterial spot,False,True
+train/Tomato Septoria leaf spot/bd0b83af4c5e4b739ccc6c36fa66f141.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/bed-4-tomatoes-23jun13.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/bigseptoria01.jpg,Septoria leaf spot,Late blight,Early blight,Late blight,True,True
+train/Tomato Septoria leaf spot/bnX8Q.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/caf212ccf4696675469a0beaa9e57213.jpg,Septoria leaf spot,Late blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/classic-septoria.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/closeup-of-tomato-leaf-y4af51-1024x768.jpg,Septoria leaf spot,Late blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/confused-early-blight-septoria-zoom.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/early+blight+on+leaf+yel+halo+IMG_2313.JPG.jpg,Septoria leaf spot,Late blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/gray-leaf-spot.jpg,Septoria leaf spot,Early blight,Late blight,Bacterial spot,False,True
+train/Tomato Septoria leaf spot/img_6564.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/leafspot-5aba8283642dca003687f6fa.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria+on+rudbeckia.jpg,Septoria leaf spot,Late blight,Early blight,Septoria leaf spot,False,True
+train/Tomato Septoria leaf spot/septoria+tomato.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria-leaf-spot-2.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria-leaf-spot-on-tomato-1.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria-leaf-spot-tomato-1.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria-leaf-spot-tomatoes1x2400-17g2jzo.jpg,Septoria leaf spot,Leaf mold,Leaf mold,Leaf mold,False,True
+train/Tomato Septoria leaf spot/septoria-leaf-spot-tomatoes2x2400-202yoxg.jpg,Septoria leaf spot,Septoria leaf spot,Leaf mold,Leaf mold,False,True
+train/Tomato Septoria leaf spot/septoria-leaf-spot-treatment-leaf-spot-septoria-leaf-spot-soil-treatment-septoria-leaf-spot-tomato-organic-treatment.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria-leafspot-on-tomato-leaf-rp-c.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria-lycopersici-ascomycota-common-fungal-leaf-disease-of-tomato-picture-id128110611.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria-tomato-leaf.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria2_600px.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria3.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria5.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria_leaf_spot_of_tomato-1500x750.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria_tom_leaves1x1200.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria_tom_seedlings2x1200.jpg,Septoria leaf spot,Late blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/septoria_tom_seedlings5x1200.jpg,Septoria leaf spot,Early blight,Early blight,Late blight,True,True
+train/Tomato Septoria leaf spot/septoria_tomato.jpg,Septoria leaf spot,Septoria leaf spot,Late blight,Late blight,False,True
+train/Tomato Septoria leaf spot/septorialeafspot.jpg,Septoria leaf spot,Septoria leaf spot,Early blight,Early blight,False,True
+train/Tomato Septoria leaf spot/septorialeafspot2.jpg,Septoria leaf spot,Septoria leaf spot,Early blight,Early blight,False,True
+train/Tomato Septoria leaf spot/septorialycopersici_small.jpg,Septoria leaf spot,Late blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/slide21-n.jpg,Septoria leaf spot,Septoria leaf spot,Early blight,Early blight,False,True
+train/Tomato Septoria leaf spot/sls1.jpg,Septoria leaf spot,Septoria leaf spot,Early blight,Early blight,False,True
+train/Tomato Septoria leaf spot/tomato%2Bseptoria%2Bleaf%2Bspot2.JPG.jpg,Septoria leaf spot,Late blight,Early blight,Leaf mold,False,True
+train/Tomato Septoria leaf spot/tomato-badleaves.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-blight-treatment-blight.jpg,Septoria leaf spot,Septoria leaf spot,Bacterial spot,Bacterial spot,False,True
+train/Tomato Septoria leaf spot/tomato-disease-septoria-leaf-spot-d7e1x9.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-disease-septoria-leaf-spot-d7e1xe.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-disease-septoria-leaf-spot-d7e1xm.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-early-blight-e1437503226856.jpg,Septoria leaf spot,Early blight,Early blight,Septoria leaf spot,False,True
+train/Tomato Septoria leaf spot/tomato-leaf-spot-septoria-lycopersici-leaf-spotting-on-tomato-at9jap.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-leaf-spot-septoria-lycopersici-on-a-tomato-leaflet-acg9j5.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-plant-is-infected-with-septoria-leaf-spot-1.jpg,Septoria leaf spot,Late blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-plant-is-infected-with-septoria-leaf-spot.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-septoria-3-500x384.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-septoria-5-500x384.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot--.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-600.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato_leaf_spots_1500x1500%253E.jpg,Septoria leaf spot,Late blight,Late blight,Late blight,True,True
+train/Tomato Septoria leaf spot/tomato_leaves_300x300%2523.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato_septoria_05_zoom.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomato_septoria_alternaria_1.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/tomatoseptorialeafspotjpg-788d20798a3c74e7.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+train/Tomato Septoria leaf spot/vdu-tomato-sept-eb-285x300.jpg,Septoria leaf spot,Septoria leaf spot,Early blight,Early blight,False,True
+train/Tomato Septoria leaf spot/web1_copy_tomato-septoria-leaf-spot4.jpg,Septoria leaf spot,Septoria leaf spot,Early blight,Early blight,False,True
+train/Tomato Septoria leaf spot/x3-most-common-types-tomato-blight.jpg.pagespeed.ic.5cLJi6TXEi.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf/003.JPG.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/009-e1373768789869.jpg,Healthy,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf/100_8283.jpg,Healthy,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf/15481477375.jpg,Healthy,Late blight,Late blight,Spider mites,False,True
+train/Tomato leaf/1686.jpg,Healthy,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf/1688.jpg,Healthy,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf/17371378-tomato-leaf.jpg,Healthy,Septoria leaf spot,Bacterial spot,Late blight,False,True
+train/Tomato leaf/2013-08-20-03.jpg,Healthy,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf/2013-08-20-04.jpg,Healthy,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf/20130609_151253_zpsc7d93f62.jpg,Healthy,Early blight,Bacterial spot,Late blight,False,True
+train/Tomato leaf/20140818-tomato-sauce-vicky-wasik-1.jpg,Healthy,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf/2015-09-17-01.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/20160428_080421.jpg,Healthy,Early blight,Healthy,Early blight,False,True
+train/Tomato leaf/Bacterial-leaf-spot-transplants1.jpg,Healthy,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf/Basil%2Binfected%2Bby%2BTomato%2BSpotted%2BWilt%2BVirus.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/CTG514794.jpg,Healthy,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf/DSCN1016.JPG.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/Fig-2.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/IMG_2061.JPG.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/IMG_3011.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/IMG_3192.JPG.jpg,Healthy,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf/L.peruv-assort.jpg,Healthy,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf/Leaves-of-Tomato.jpg,Healthy,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf/PxWBE.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/Tomato%2Bleaf.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/curling-issues.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/depositphotos_120361722-stock-photo-tomato-leaf-closeup.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/depositphotos_143371585-stock-photo-tomato-leaf-closeup-isolated-on.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/depositphotos_7182856-stock-photo-tomato-leaf.jpg,Healthy,Septoria leaf spot,Late blight,Late blight,False,True
+train/Tomato leaf/flies.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/fpls-08-01602-g001.jpg,Healthy,Septoria leaf spot,Early blight,Late blight,False,True
+train/Tomato leaf/happier-inside.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/img_1028.jpg,Healthy,Late blight,Early blight,Late blight,True,True
+train/Tomato leaf/img_6635.jpg,Healthy,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf/late_blight_tomato_leaf4x1200.jpg,Healthy,Late blight,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato leaf/mortgage-lifter-yellow-leaves-2.jpg,Healthy,Early blight,Healthy,Healthy,False,True
+train/Tomato leaf/p1011399.jpg,Healthy,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf/russian-2-319-dt-2010-leaves-high-tunnel-9-29-2014-c.jpg,Healthy,Late blight,Bacterial spot,Bacterial spot,False,True
+train/Tomato leaf/single-a-green-leaf-of-tomato-picture-id496662675?k=6&m=496662675&s=612x612&w=0&h=6zKfv022H_9cLQSIR_kpcOAlTeg1eIVtLBbc80PQA7Y=.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/stock-photo-leaves-of-tomato-plant-isolated-on-white-12085288.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/stock-photo-tomato-leaf-isolated-on-white-background-580281301.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/stock-photo-tomato-leaves-close-up-macro-shot-isolated-on-white-background-78796204.jpg,Healthy,Late blight,Late blight,Spider mites,False,True
+train/Tomato leaf/tomato-leaf-20728368.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/tomato-leaf-26180166.jpg,Healthy,Septoria leaf spot,Early blight,Late blight,False,True
+train/Tomato leaf/tomato-leaf-6291945.jpg,Healthy,Septoria leaf spot,Early blight,Late blight,False,True
+train/Tomato leaf/tomato-leaf-6424287.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/tomato-leaf-close-up.jpg,Healthy,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf/tomato-leaf-isolated-white-34309524.jpg,Healthy,Late blight,Early blight,Late blight,True,True
+train/Tomato leaf/tomato-leaf.jpg,Healthy,Late blight,Septoria leaf spot,Late blight,False,True
+train/Tomato leaf/tomato-leaves-17427786.jpg,Healthy,Septoria leaf spot,Early blight,Late blight,False,True
+train/Tomato leaf/tomato-leaves-9025906.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/tomato-leaves.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf/tomato-vine-ripe-leaves-isolated-against-white-34863029.jpg,Healthy,Late blight,Late blight,Spider mites,False,True
+train/Tomato leaf bacterial spot/05-069f1.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/05-069f12.jpg,Bacterial spot,Early blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/05-069f9.jpg,Bacterial spot,Early blight,Late blight,Target spot,False,True
+train/Tomato leaf bacterial spot/10-3-bacterial-speck-on-tomato-RON.jpg,Bacterial spot,Early blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/110608-01-8356c-lg.jpg,Bacterial spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/13582051_f520.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/250?cb=20100819110637.jpg,Bacterial spot,Early blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/266914753eb19d87b80567baed1a0f66.jpg,Bacterial spot,Septoria leaf spot,Late blight,Septoria leaf spot,False,True
+train/Tomato leaf bacterial spot/30290.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/3182.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/38849847120_7ae02bd6c3_b.jpg,Bacterial spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/39765006175_e2f0da764d_b.jpg,Bacterial spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/3bacterial-canker1.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/4-6%20Keep%20bacterial%20diseasesMARY%20-%20D.jpg,Bacterial spot,Early blight,Early blight,Leaf mold,False,True
+train/Tomato leaf bacterial spot/5114949114265600-600x272.jpeg.jpg,Bacterial spot,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/59380.jpg,Bacterial spot,Early blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/BCH%20medium%20thumbnail%20for%20upload%20%2814%29.jpg,Bacterial spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Bacterial+Speck+-+Tomatoes.jpg,Bacterial spot,Late blight,Late blight,Septoria leaf spot,False,True
+train/Tomato leaf bacterial spot/Bacterial+Spot+-+Tomatoes.jpg,Bacterial spot,Yellow Leaf Curl Virus,Leaf mold,Leaf mold,False,True
+train/Tomato leaf bacterial spot/Bacterial-Leaf-Spot-2.jpg,Bacterial spot,Early blight,Late blight,Bacterial spot,False,True
+train/Tomato leaf bacterial spot/Bacterial-Spot-of-Tomato-Img-2.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Bacterial-speck-tomato-leaves.jpg,Bacterial spot,Septoria leaf spot,Early blight,Septoria leaf spot,False,True
+train/Tomato leaf bacterial spot/Bacterial-spot-on-tomato-leaves.jpg,Bacterial spot,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Bacterial-spot-tomato.jpg,Bacterial spot,Yellow Leaf Curl Virus,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato leaf bacterial spot/Bacterial_spots1300.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Bacterial_spots2276.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Bacterial_spots2277.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/Bacterial_spots562.jpg,Bacterial spot,Late blight,Early blight,Late blight,True,True
+train/Tomato leaf bacterial spot/Bacterial_spots586.jpg,Bacterial spot,Early blight,Healthy,Early blight,False,True
+train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/CankerFoliar-copy-50-QUALITY-122b09b.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/CankerRhiemsFiring1-copy-50-QUALITY-16lcw30.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Figure-1-6.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Figure-3-7.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/IMG_2348.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Jeter%20Mtn%20Farm_7053.JPG.jpg,Bacterial spot,Septoria leaf spot,Late blight,Late blight,False,True
+train/Tomato leaf bacterial spot/Leaf%2Bspot%2B1000.jpg,Bacterial spot,Septoria leaf spot,Late blight,Bacterial spot,False,True
+train/Tomato leaf bacterial spot/Leaf%2Bsymptoms%2BMDA.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Leaf-Spot-300x253.jpg,Bacterial spot,Septoria leaf spot,Late blight,Early blight,False,True
+train/Tomato leaf bacterial spot/Leaf-spots-on-tomato-leaves-Credits-Hank-Dankers_Q320.jpg,Bacterial spot,Early blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/Leafspotx450xBugwood.jpg,Bacterial spot,Septoria leaf spot,Bacterial spot,Early blight,False,True
+train/Tomato leaf bacterial spot/LyraEDISServlet.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/Paret-Fig-1-tomato-bacterial-leaf-spot.jpg,Bacterial spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Pest2371.jpg,Bacterial spot,Late blight,Late blight,Bacterial spot,False,True
+train/Tomato leaf bacterial spot/TC3.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/TC6-300x194.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/Tomato%20bacterial%20canker.JPG.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Tomato%20greenhouse%20phythotoxicity03F.JPG.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/Tomato-Canker-Marginal-Necrosis-Leaf-GH-Guat-50-QUALITY-10e6dzu.jpg,Bacterial spot,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/Tomato2_original.JPG?1472597932.jpg,Bacterial spot,Early blight,Healthy,Early blight,False,True
+train/Tomato leaf bacterial spot/TomatoBacterialSpot2.jpg,Bacterial spot,Septoria leaf spot,Leaf mold,Late blight,False,True
+train/Tomato leaf bacterial spot/alter_cank2-150x150.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/b-speck.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/bac_spot1-300x298.jpg,Bacterial spot,Late blight,Leaf mold,Leaf mold,False,True
+train/Tomato leaf bacterial spot/bac_spot_tomato_leaf_l.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/bact-spot-leaf-big.jpg,Bacterial spot,Early blight,Leaf mold,Late blight,False,True
+train/Tomato leaf bacterial spot/bacterial%20leaf%20spot.jpg,Bacterial spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/bacterial-canker4x640-1nz1vm7.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/bacterial-leaf-spot.jpg,Bacterial spot,Early blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/bacterial-speck-tomato-2.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/bacterial-speck-tomato-3.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/bacterial-speck-tomato1x2400-275mmny.jpg,Bacterial spot,Septoria leaf spot,Leaf mold,Late blight,False,True
+train/Tomato leaf bacterial spot/bacterialLeafSpot04-xqxm03.jpg,Bacterial spot,Late blight,Yellow Leaf Curl Virus,Early blight,False,True
+train/Tomato leaf bacterial spot/bacterialLeafSpot07-2jqdlmz.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/bacterialSpeck03510339f27656b-1scmgh1.jpg,Bacterial spot,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/bacterialspottomato2.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/bc34aec4ea7f60a64e380fda44c2f380.jpg,Bacterial spot,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/beg.jpg,Bacterial spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/clothes014.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/droppedImage_3.jpg,Bacterial spot,Late blight,Late blight,Septoria leaf spot,False,True
+train/Tomato leaf bacterial spot/image3_original.JPG?1472755422.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/image5_300x300%2523.JPG?1472755422.jpg,Bacterial spot,Septoria leaf spot,Late blight,Late blight,False,True
+train/Tomato leaf bacterial spot/kg32-beefsteak-tomatoes-08_lg.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/latest?cb=20100808132744.jpg,Bacterial spot,Septoria leaf spot,Septoria leaf spot,Early blight,False,True
+train/Tomato leaf bacterial spot/leaf-spot3-big.jpg,Bacterial spot,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/my-plant-has-brown-spots-leaf-spot-and-canker-on-dogwood.jpg,Bacterial spot,Septoria leaf spot,Late blight,Early blight,False,True
+train/Tomato leaf bacterial spot/patarea-bacteriana-frunzelor-pseudomonas-syringae-maculicola-31_5_2.jpg,Bacterial spot,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/pddl-highlights-fig-1-bact-spot.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/photo-1.jpg,Bacterial spot,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/photo-764060.JPG.jpg,Bacterial spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/pp1244-05.jpeg.jpg,Bacterial spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/stock-photo-bacterial-spot-on-tomato-559799107.jpg,Bacterial spot,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/tomato-plant-diseases-identification-leaf-spot-tomato-disease-tomato-plant-fungus-identification.jpg,Bacterial spot,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf bacterial spot/tomato-plant-leaves-brown-spots-tomato-leaves-older-ones-with-spots.jpg,Bacterial spot,Late blight,Healthy,Healthy,False,True
+train/Tomato leaf bacterial spot/tomato1A.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf bacterial spot/tomato_bacterial-speck_03_zoom.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf bacterial spot/tomato_xanthomonas_foliage.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf late blight/118A_Tom_Late.jpg,Late blight,Late blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/20150619d.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/2017-08-27%2B-%2BLate%2BBlight%2Bon%2BGypsy%2B1.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/5816170621_e1cce08736_z.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/600.jpg,Late blight,Late blight,Late blight,Bacterial spot,False,False
+train/Tomato leaf late blight/7262-drought.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/924977LateBlightLeaf.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/F%294.jpg,Late blight,Early blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/FS547-6-big.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/Fig.%2014_opta.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/IMG_1526.jpg,Late blight,Late blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/IMG_2254.JPG.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/IMG_4182.JPG.jpg,Late blight,Early blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/IMG_5368.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/IMG_5813.jpg,Late blight,Late blight,Early blight,Late blight,False,False
+train/Tomato leaf late blight/LB-2-225x300.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/LBleaf2INIA_0.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/Late%20blight%20tomato1.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/Late-Blight-A.jpg,Late blight,Early blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/Late-Blight-on-Tomato-4JDill.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/Late-blight-foliar-leasion-on-tomato.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/Late-blight-on-a-tomato-leaf.jpg,Late blight,Late blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/Late-blight-symptoms-on-tomato-leaves-1r3uhy2.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/Late-blight-tomato-leaf-VikramBisht-MBag.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg,Late blight,Late blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/LateBlight-Tomato-JJ-2009-17nxg4q.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/LateBlt09_05.jpg,Late blight,Early blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/LateBlt_FromRusinek.jpg,Late blight,Early blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/Late_blight_on_tomato_leaf_%287871756748%29.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/Pest2369.jpg,Late blight,Early blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/TOMATO%20LATE%20BLIGHT%20ON%20LEAF.jpg,Late blight,Late blight,Late blight,Target spot,False,False
+train/Tomato leaf late blight/ToamtoLateBlight3-Version-3-oohvze.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/Tomato%20late%20blight%20lesion%20closeup%2013F.JPG.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/Tomato-Late-BlightBM.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/Tomato-late-blight-leaf-Margaret-McGrath-Cornell-Bugwood.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/TomatoBlight.JPG.jpg,Late blight,Late blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/TomatoLateBlight-3-Underside-2ebj05b-300x225.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/TomatoLateBlightTop.jpg,Late blight,Late blight,Late blight,Bacterial spot,False,False
+train/Tomato leaf late blight/Tomato_Blight_Leaves.JPG.jpg,Late blight,Early blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/a7710b5901ba1f8e9759ef7576cd9f09.jpg,Late blight,Early blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/dsc_4621c.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/dsc_4624s.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/dsc_8140cs.jpg,Late blight,Early blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/gardening-moisture-lateblight-tomato-leaf.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/late-blight-TomC2-10.jpg,Late blight,Early blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/late-blight-fungicides.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/late-blight-phytophthora-infestans-damage-to-tomato-leaves-and-fruit-cmnxnf.jpg,Late blight,Late blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/late-blight-tom-leaf.jpg,Late blight,Early blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/late-blight-tomato-leaf.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/late-blight-tomato.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/late_blight_2013_longisland1x1200.jpg,Late blight,Early blight,Early blight,Late blight,False,False
+train/Tomato leaf late blight/late_blight_2013_longisland2x1200.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/late_blight_drought_leaves1x1200.jpg,Late blight,Leaf mold,Leaf mold,Leaf mold,False,False
+train/Tomato leaf late blight/late_blight_drought_leavescuux1200.jpg,Late blight,Late blight,Early blight,Late blight,False,False
+train/Tomato leaf late blight/late_blight_tomato_leaf.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/late_blight_tomato_leaf1x1200.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/late_blight_tomato_leaf5x12001-650x305.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/late_blight_tomato_leaf5x12001.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/late_blight_tomato_leaf_.jpg,Late blight,Early blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/late_blight_tomato_leaf_sporex1200.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/late_blight_tomato_leavesx500.jpg,Late blight,Leaf mold,Leaf mold,Leaf mold,False,False
+train/Tomato leaf late blight/late_blight_tomato_transplant2x1200.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/late_blight_tomato_unusual-symptomsx1200.jpg,Late blight,Late blight,Leaf mold,Leaf mold,False,False
+train/Tomato leaf late blight/lateblight2.jpg,Late blight,Late blight,Yellow Leaf Curl Virus,Late blight,False,False
+train/Tomato leaf late blight/lateblightTom_lesion.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/lateblightTom_lesion3.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/lb2.jpg,Late blight,Late blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/lb_leaf_lesions2x1200.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/lb_leaf_lesions3x1200.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/lb_leaf_lesions4x1200.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/lbleaf.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/p1020076cs.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/photo-2.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/photo-9.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/stock-photo-tomato-plants-infected-by-the-late-blight-plant-pathogen-phytophthora-infestans-macro-539209615.jpg,Late blight,Early blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/symptoms_of_late_blight_0.jpg,Late blight,Early blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/tomato+blight.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/tomato-blight-phytophthora-infestans-close-up-of-infected-leaf-b5n95x.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/tomato-late-blight-conn-2015-137c.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/tomato-late-blight-conn-2015-139rcs.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/tomato-late-blight-leaf-61-3x32.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-lesions-and-damage-on-tomato-bh3w9j.jpg,Late blight,Early blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-lesions-on-greenhouse-grown-ATA11J.jpg,Late blight,Septoria leaf spot,Septoria leaf spot,Septoria leaf spot,False,False
+train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-mycelium-and-lesions-on-a15yr2.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-necrosis-sporulation-on-a-tomato-leaf-underside-X5YDDP.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-necrosis-sporulation-on-a-tomato-leaf-underside-XA233C.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-on-tomato-leaves-a15ym0.jpg,Late blight,Early blight,Early blight,Early blight,False,False
+train/Tomato leaf late blight/tomato-late-blight-sporulation-on-a-tomato-leaflet-picture-id81781370?s=612x612.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/tomato.early.blightH.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/tomato_D33a-Late-blight-015-OMAFHRT_zoom.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/tomato_late-blight_01_zoom.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+train/Tomato leaf late blight/tomato_late-blight_03_zoom.jpg,Late blight,Late blight,Late blight,Yellow Leaf Curl Virus,False,False
+train/Tomato leaf late blight/tomato_late-blight_05_zoom.jpg,Late blight,Yellow Leaf Curl Virus,Late blight,Late blight,False,False
+train/Tomato leaf mosaic virus/1422_0.jpeg.jpg,Mosaic virus,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/3-tomato-mosaic-virus_web.jpg,Mosaic virus,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/4b0bfd_df5a85f728c74cecbe908a24feadab02.jpg,Mosaic virus,Yellow Leaf Curl Virus,Late blight,Late blight,False,True
+train/Tomato leaf mosaic virus/51196-004-61703A1B.jpg,Mosaic virus,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf mosaic virus/5Tomato+Mosaic+Virus.jpg,Mosaic virus,Yellow Leaf Curl Virus,Bacterial spot,Late blight,False,True
+train/Tomato leaf mosaic virus/DSC02246.JPG.jpg,Mosaic virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf mosaic virus/TMV-3.jpg,Mosaic virus,Yellow Leaf Curl Virus,Late blight,Late blight,False,True
+train/Tomato leaf mosaic virus/TNRV2.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/Tomato%2Bmosaic%2Bvirus.jpg,Mosaic virus,Early blight,Late blight,Late blight,True,True
+train/Tomato leaf mosaic virus/Tomato+mosaic+virus.jpg,Mosaic virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf mosaic virus/d41c86a650e49b8066d6b347d8e9d3ad.jpg,Mosaic virus,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf mosaic virus/dahliaviralsymptoms2lowresjpg.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/dummen-tmv.jpg,Mosaic virus,Yellow Leaf Curl Virus,Late blight,Late blight,False,True
+train/Tomato leaf mosaic virus/fig1-2k11-163-165.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/fig2-2k11-1-12.jpg,Mosaic virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf mosaic virus/image018.jpg,Mosaic virus,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf mosaic virus/image022.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/image024.jpg,Mosaic virus,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/mosaic-virus-foliage.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/mosaic_virus_tomato.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/mosaic_virus_tomato_small.jpg,Mosaic virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf mosaic virus/mosiac-virus3.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/stock-photo-tomato-mosaic-virus-disease-on-tomato-559799668.jpg,Mosaic virus,Yellow Leaf Curl Virus,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato leaf mosaic virus/thumb-500.jpg,Mosaic virus,Yellow Leaf Curl Virus,Early blight,Early blight,False,True
+train/Tomato leaf mosaic virus/tmv-tomato-16.jpg,Mosaic virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf mosaic virus/tomato-fern-leaf-a-symptom-of-tmv-cmv-or-pepmv-virus-on-tomato-plants-h6ey8w.jpg,Mosaic virus,Late blight,Early blight,Yellow Leaf Curl Virus,False,True
+train/Tomato leaf mosaic virus/tomato-leaf-herbicide-damage.jpg,Mosaic virus,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf mosaic virus/tomato-leaves-260nw-670831669.jpg,Mosaic virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf mosaic virus/tomato-mosaic-virus-1.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/tomato-mosaic-virus-F0BA26.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/tomato-mosaic-virus-disease-on-260nw-559799638.jpg,Mosaic virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf mosaic virus/tomato-mosaic-virus-disease-on-260nw-625499771.jpg,Mosaic virus,Late blight,Early blight,Leaf mold,False,True
+train/Tomato leaf mosaic virus/tomato-mosaic-virus-disease-on-260nw-625499777.jpg,Mosaic virus,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf mosaic virus/tomato-mosaic-virus-disease-on-260nw-625499780.jpg,Mosaic virus,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf mosaic virus/tomato-mosaic-virus-leaf.jpg,Mosaic virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf mosaic virus/tomato-mosaic-virus.jpg,Mosaic virus,Yellow Leaf Curl Virus,Late blight,Late blight,False,True
+train/Tomato leaf mosaic virus/tomato_leaf_curl_ND_on_luffah_KC3701030-3.jpg,Mosaic virus,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf mosaic virus/tomato_mosaic_virus.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/tomato_virus_01_zoom.jpg,Mosaic virus,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf mosaic virus/tomato_virus_06_zoom.jpg,Mosaic virus,Late blight,Leaf mold,Late blight,False,True
+train/Tomato leaf mosaic virus/tomatodisease001sm.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf mosaic virus/wd0phb4.jpg,Mosaic virus,Leaf mold,Healthy,Healthy,False,True
+train/Tomato leaf yellow virus/072.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/1342017-162221-44540.jpg,Yellow Leaf Curl Virus,Early blight,Early blight,Mosaic virus,False,True
+train/Tomato leaf yellow virus/14456.img.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Target spot,False,True
+train/Tomato leaf yellow virus/18071.img.jpg,Yellow Leaf Curl Virus,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/2.--Virused-tomato-leaves-versus.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/28619919393_7ef44acccc_b.jpg,Yellow Leaf Curl Virus,Early blight,Septoria leaf spot,Mosaic virus,False,True
+train/Tomato leaf yellow virus/29994445671_b6914b44d0_b.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/36ca1410e232eec4a8003fe411246820.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato leaf yellow virus/5146.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/534ddf3a932e62dd929a3ac1b29bfa29.jpg,Yellow Leaf Curl Virus,Early blight,Healthy,Early blight,False,True
+train/Tomato leaf yellow virus/7585001780_4b89e826b7.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Late blight,True,True
+"train/Tomato leaf yellow virus/8.--Virus-Damaged-foliage-at-top-versus-healthy,-non-infected-bottom-foliage.jpg",Yellow Leaf Curl Virus,Early blight,Late blight,Late blight,True,True
+train/Tomato leaf yellow virus/8226402609_62d16884a7_b.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato leaf yellow virus/8227475116_0d40e8f21c_b.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Early blight,False,True
+train/Tomato leaf yellow virus/8e60bae9f613f360403943f108a03083.jpg,Yellow Leaf Curl Virus,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf yellow virus/DSC01999.JPG.jpg,Yellow Leaf Curl Virus,Septoria leaf spot,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/DSC02006.JPG.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Early blight,False,True
+train/Tomato leaf yellow virus/DSC02007.JPG.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/DSC_3019_320x209.jpg,Yellow Leaf Curl Virus,Early blight,Early blight,Leaf mold,False,True
+train/Tomato leaf yellow virus/Figure-4.jpg,Yellow Leaf Curl Virus,Early blight,Early blight,Spider mites,False,True
+train/Tomato leaf yellow virus/IMG_2684.JPG.jpg,Yellow Leaf Curl Virus,Early blight,Late blight,Bacterial spot,False,True
+train/Tomato leaf yellow virus/IMG_2686.JPG.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/IMG_2687.JPG.jpg,Yellow Leaf Curl Virus,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/IU-TYLCV_img_8.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf yellow virus/TYLCV-tomate-DB-441-170.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/TYLCV-tomate-DB-442-167.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf yellow virus/TYLCV-tomate-DB-445-171.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Leaf mold,False,True
+train/Tomato leaf yellow virus/TYLCV1.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Early blight,Spider mites,False,True
+train/Tomato leaf yellow virus/TYLCV2.jpg,Yellow Leaf Curl Virus,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/TYLCV4.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato leaf yellow virus/TYLCVDFerrinlr.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/art_15017325188173_a24a66.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/dscn1652cropped.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/illustration-thematique-urbino-fig5.plante%20tylcv.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/latest?cb=20100719124603.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf yellow virus/leaf%20curl_3.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/leaves-curling-on-tomato-plant-characteristic-symptoms-tomato-plants-leaves-curling-down-on-tomato-plant.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Healthy,Late blight,False,True
+train/Tomato leaf yellow virus/leaves-on-tomato-plant-turning-yellow-what-does-it-mean-when-your-plant-leaves-turn-yellow-tomato-leaf-problems-a-guide-to-leaves-tomato-plant-turning-yellow.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf yellow virus/psyllid-yellows.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato leaf yellow virus/r_tomato.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/s-prasanth-kumar-young-scientist-awarded-presentation-2-728.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/tj5itxzunn3k.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Late blight,True,True
+train/Tomato leaf yellow virus/tlcv-tomato-leaf-curl-virus-symptoms-on-a-glasshouse-tomato-plant-ACGAG6.jpg,Yellow Leaf Curl Virus,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/tlcv-tomato-leaf-curl-virus-symptoms-on-a-glasshouse-tomato-plant-bmyh62.jpg,Yellow Leaf Curl Virus,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf yellow virus/tomato-yellow-closeup-2.jpg,Yellow Leaf Curl Virus,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/tomato-yellow-closeup-3.jpg,Yellow Leaf Curl Virus,Early blight,Early blight,Early blight,True,True
+train/Tomato leaf yellow virus/tomato-yellow-closeup-4.jpg,Yellow Leaf Curl Virus,Late blight,Early blight,Early blight,True,True
+train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-disease-260nw-1006958086.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-disease-260nw-1072448252.jpg,Yellow Leaf Curl Virus,Early blight,Healthy,Early blight,False,True
+train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-symptoms-on-tomato-leaves-on-plants-ACGAME.jpg,Yellow Leaf Curl Virus,Late blight,Early blight,Late blight,True,True
+train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-symptoms-on-tomato-leaves-on-plants-AXKWFY.jpg,Yellow Leaf Curl Virus,Early blight,Early blight,Late blight,True,True
+train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-tomato-1.jpg,Yellow Leaf Curl Virus,Early blight,Late blight,Late blight,True,True
+train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-tylcv_950983.jpg,Yellow Leaf Curl Virus,Early blight,Late blight,Late blight,True,True
+train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-tylvcv-symptoms-on-a-tomato-plant-under-BMYHXY.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Early blight,Early blight,False,True
+train/Tomato leaf yellow virus/tomato_yellow_leaf_curl_virus.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/tomatoyellowleafcurlcropped.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/tylcv.jpg,Yellow Leaf Curl Virus,Healthy,Early blight,Early blight,False,True
+train/Tomato leaf yellow virus/tylcv1-.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Spider mites,False,True
+train/Tomato leaf yellow virus/virus1.jpg,Yellow Leaf Curl Virus,Septoria leaf spot,Late blight,Late blight,False,True
+train/Tomato leaf yellow virus/virus2.jpg,Yellow Leaf Curl Virus,Early blight,Late blight,Early blight,True,True
+train/Tomato leaf yellow virus/yellowing.JPG.jpg,Yellow Leaf Curl Virus,Late blight,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,False,True
+train/Tomato mold leaf/100_4542.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/119B_Tom_Mold.jpg,Leaf mold,Late blight,Leaf mold,Early blight,False,True
+train/Tomato mold leaf/2195890.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/23600077_1572609202782510_2145699867_o.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/23601051_1572608349449262_2029169498_o.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/4118c92ffde66d327ee14e4023320bf7.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/5830204360_757cd7fdfc_z.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/603-116-0.jpg,Leaf mold,Early blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/6032331.JPG.jpg,Leaf mold,Late blight,Early blight,Early blight,True,True
+train/Tomato mold leaf/607-155-0.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/607-155-1.jpg,Leaf mold,Late blight,Early blight,Early blight,True,True
+train/Tomato mold leaf/8915974546_00664cefe3_z.jpg,Leaf mold,Late blight,Healthy,Late blight,False,True
+train/Tomato mold leaf/ArticleImage.aspx?imgid=4987.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/B%29-Leafunsidecladosp-envez.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/BlackLeafMold2.jpg,Leaf mold,Early blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/Botrytis-Tomato-Seedlings-2-copy-50QUALITY-17wck0d.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/DSCN2697.jpg,Leaf mold,Early blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/Fig.%2015_opta.jpg,Leaf mold,Early blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/Fig.%2016_opt.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/GIVXB.jpg,Leaf mold,Early blight,Early blight,Early blight,True,True
+train/Tomato mold leaf/HighTunnel_TLM5.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/HighTunnel_TLM6.jpg,Leaf mold,Late blight,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato mold leaf/IMG_1261.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/IMG_7442%20resized_0.preview.jpg,Leaf mold,Late blight,Early blight,Bacterial spot,False,True
+train/Tomato mold leaf/Leaf+mold+tomato+%25282%2529.JPG.jpg,Leaf mold,Early blight,Early blight,Early blight,True,True
+train/Tomato mold leaf/Leaf+mold+tomato+%25283%2529.JPG.jpg,Leaf mold,Early blight,Early blight,Early blight,True,True
+train/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/Leaf-mold-web.jpg,Leaf mold,Late blight,Early blight,Early blight,True,True
+train/Tomato mold leaf/Leaf-mold3.jpg,Leaf mold,Late blight,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato mold leaf/OLU13.jpg,Leaf mold,Early blight,Early blight,Early blight,True,True
+train/Tomato mold leaf/Ormvn.jpg,Leaf mold,Yellow Leaf Curl Virus,Early blight,Early blight,False,True
+train/Tomato mold leaf/P1020365.jpg,Leaf mold,Late blight,Late blight,Septoria leaf spot,False,True
+train/Tomato mold leaf/Problem-2a.jpg,Leaf mold,Early blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/Tomato%20greenhouse%20leaf%20edema%20and%20distortion2F.JPG.jpg,Leaf mold,Late blight,Leaf mold,Early blight,False,True
+train/Tomato mold leaf/Tomato+leaf+mold.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/TomatoLeafMold1-50QUALITY-16lgkq6.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/TomatoLeafMold2-50QUALITY-1b89zfs.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/black%20leaf%20mold%20%283%29.JPG?itok=u5TDHCSM.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/black%20leaf%20mold%20%284%29.JPG?itok=DIIUw9JU.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/d-to-tylv-fo005-14496A31BE70553130A.jpg,Leaf mold,Early blight,Healthy,Early blight,False,True
+train/Tomato mold leaf/dscf2712.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/dscn6690.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/gray-leaf-spot-300x225.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/gray-mold-on-tomato-leaf.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/grey-mould-botrytis-cinerea-on-bottom-of-a-tomato-leaf-late-in-the-AFRDAN.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/image233.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/latest?cb=20100723105221.jpg,Leaf mold,Late blight,Healthy,Healthy,False,True
+train/Tomato mold leaf/leaf%2Binf%2B800%2B1.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/leaf_mold1.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/leaf_mold2.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/leaf_mold_nightshade1x500.jpg,Leaf mold,Yellow Leaf Curl Virus,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato mold leaf/leaf_mold_nightshade2x500.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/leaf_mold_tomato1x1200.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/leaf_mold_tomato2x1200.jpg,Leaf mold,Late blight,Late blight,Leaf mold,False,True
+train/Tomato mold leaf/leaf_mold_tomato3x1200.jpg,Leaf mold,Early blight,Early blight,Early blight,True,True
+train/Tomato mold leaf/leaf_mold_tomato4x1200.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/leaf_mold_tomato5x1200.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/leaf_mold_tomato6x1200.jpg,Leaf mold,Late blight,Late blight,Yellow Leaf Curl Virus,False,True
+train/Tomato mold leaf/leaf_mold_tomato7x1200.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/leafmold.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/leafmoldtomato1.jpg,Leaf mold,Yellow Leaf Curl Virus,Late blight,Late blight,False,True
+train/Tomato mold leaf/leafmoldtomato2.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/pm3.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/tdisease12.jpg,Leaf mold,Septoria leaf spot,Early blight,Leaf mold,False,True
+train/Tomato mold leaf/tdisease6.jpg,Leaf mold,Septoria leaf spot,Leaf mold,Leaf mold,False,True
+train/Tomato mold leaf/tdisease7.jpg,Leaf mold,Early blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/tomato-gray-leaf-spot.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/tomato-leaf-2.jpg,Leaf mold,Early blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/tomato-leaf-mold-2.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/tomato-leaf-mold-infection-on-a-leaf-top-and-underside-picture-id81781575?s=612x612.jpg,Leaf mold,Early blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/tomato-leaf-mold.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/tomato.jpg,Leaf mold,Early blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/tomato_Leaf-roll-physiological-7059-SLoewen_thm.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/tomato_fulvia.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/tomato_fulvia2.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/tomato_leaf-mold_01_zoom.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/tomato_leaf-mold_02_zoom.jpg,Leaf mold,Late blight,Late blight,Early blight,True,True
+train/Tomato mold leaf/tomato_leaf-mold_03_zoom.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/tomato_leaf-mold_04_zoom.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+train/Tomato mold leaf/tomato_plants_1_original.JPG?1407178095.jpg,Leaf mold,Early blight,Early blight,Early blight,True,True
+train/Tomato mold leaf/top-leaf-mold-Fulva-fulvea-WN.jpg,Leaf mold,Early blight,Early blight,Early blight,True,True
+test/Tomato Early blight leaf/100983448.jpg,Early blight,Late blight,Late blight,Late blight,False,False
+test/Tomato Early blight leaf/1234080-Early-Blight.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+test/Tomato Early blight leaf/bugs-and-blight-061.jpg,Early blight,Early blight,Healthy,Early blight,False,False
+test/Tomato Early blight leaf/dscn3175.jpg,Early blight,Late blight,Early blight,Early blight,False,False
+test/Tomato Early blight leaf/early_blight1-150x150.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+test/Tomato Early blight leaf/earlyblight21_.jpg,Early blight,Late blight,Late blight,Early blight,False,False
+test/Tomato Early blight leaf/tomato_early-blight_01_zoom.jpg,Early blight,Early blight,Early blight,Early blight,False,False
+test/Tomato Septoria leaf spot/2STEM.jpg,Septoria leaf spot,Septoria leaf spot,Early blight,Early blight,False,True
+test/Tomato Septoria leaf spot/2septoria-tomato.jpg,Septoria leaf spot,Septoria leaf spot,Early blight,Late blight,False,True
+test/Tomato Septoria leaf spot/55830b60a7cf2.image.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+test/Tomato Septoria leaf spot/6134794031202304.jpeg.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+test/Tomato Septoria leaf spot/6447731_orig.jpg,Septoria leaf spot,Late blight,Late blight,Early blight,True,True
+test/Tomato Septoria leaf spot/7-17-Photo3_Septoria-MARY.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+test/Tomato Septoria leaf spot/RARZ4.jpg,Septoria leaf spot,Early blight,Early blight,Early blight,True,True
+test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,Septoria leaf spot,Early blight,Late blight,Early blight,True,True
+test/Tomato Septoria leaf spot/sept4disease-019.jpg,Septoria leaf spot,Septoria leaf spot,Bacterial spot,Early blight,False,True
+test/Tomato leaf/1684.jpg,Healthy,Septoria leaf spot,Yellow Leaf Curl Virus,Late blight,False,True
+test/Tomato leaf/90e2c0.jpg,Healthy,Early blight,Early blight,Early blight,True,True
+test/Tomato leaf/DSCN1015.JPG.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+test/Tomato leaf/IMG_1246.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+test/Tomato leaf/Tomato59.JPG.jpg,Healthy,Early blight,Early blight,Early blight,True,True
+test/Tomato leaf/Tomato_leaf.jpg,Healthy,Yellow Leaf Curl Virus,Late blight,Yellow Leaf Curl Virus,False,True
+test/Tomato leaf/main-qimg-d9c2a93f60568485c989670d9bbf703b.jpg,Healthy,Late blight,Late blight,Late blight,True,True
+test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+test/Tomato leaf bacterial spot/Bacterial_spots563.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+test/Tomato leaf bacterial spot/Tom_Bact3.jpg,Bacterial spot,Late blight,Late blight,Late blight,True,True
+test/Tomato leaf bacterial spot/Tom_Bact7.jpg,Bacterial spot,Late blight,Yellow Leaf Curl Virus,Leaf mold,False,True
+test/Tomato leaf bacterial spot/Tomato%2BBacterial%2BSpot%2Bon%2BLeaves.jpg,Bacterial spot,Early blight,Late blight,Early blight,True,True
+test/Tomato leaf bacterial spot/bact-spot-fig-1.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+test/Tomato leaf bacterial spot/tomato_bacterial-speck_01_zoom.jpg,Bacterial spot,Late blight,Late blight,Early blight,True,True
+test/Tomato leaf late blight/110822-206-Tomato-blight.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+test/Tomato leaf late blight/18c.jpg,Late blight,Late blight,Early blight,Early blight,False,False
+test/Tomato leaf late blight/636368370164094909-late-blight-15-.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+test/Tomato leaf late blight/70.jpg,Late blight,Early blight,Late blight,Early blight,False,False
+test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+test/Tomato leaf late blight/IMG_5808.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+test/Tomato leaf late blight/LateBlt09_06.jpg,Late blight,Early blight,Early blight,Early blight,False,False
+test/Tomato leaf late blight/dsc_8148cs.jpg,Late blight,Late blight,Late blight,Early blight,False,False
+test/Tomato leaf late blight/image.jpg,Late blight,Late blight,Late blight,Late blight,False,False
+test/Tomato leaf late blight/late_blight_tomato_leaf_spore1x1200.jpg,Late blight,Late blight,Leaf mold,Leaf mold,False,False
+test/Tomato leaf mosaic virus/9511.img.jpg,Mosaic virus,Early blight,Early blight,Early blight,True,True
+test/Tomato leaf mosaic virus/D%29AlfMov.jpg,Mosaic virus,Septoria leaf spot,Early blight,Early blight,False,True
+test/Tomato leaf mosaic virus/Tomato-Mosaic-1wdr2jx-300x225.jpg,Mosaic virus,Late blight,Late blight,Late blight,True,True
+test/Tomato leaf mosaic virus/everystockphoto-21099455-l.jpg,Mosaic virus,Yellow Leaf Curl Virus,Early blight,Yellow Leaf Curl Virus,False,True
+test/Tomato leaf mosaic virus/ill-tomato-of-tomato-mosaic-virus-DBE17N.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+test/Tomato leaf mosaic virus/tmv-tomato-34.jpg,Mosaic virus,Late blight,Late blight,Early blight,True,True
+test/Tomato leaf mosaic virus/tmv-tomato-9.jpg,Mosaic virus,Late blight,Late blight,Late blight,True,True
+test/Tomato leaf mosaic virus/toma_TMV.jpg,Mosaic virus,Early blight,Early blight,Early blight,True,True
+test/Tomato leaf mosaic virus/tomato_virus_04_zoom.jpg,Mosaic virus,Late blight,Early blight,Early blight,True,True
+test/Tomato leaf yellow virus/11-40580_5.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Spider mites,False,True
+test/Tomato leaf yellow virus/17fc47.jpg,Yellow Leaf Curl Virus,Early blight,Late blight,Early blight,True,True
+test/Tomato leaf yellow virus/8226402877_9abf151b5b_b.jpg,Yellow Leaf Curl Virus,Late blight,Late blight,Early blight,True,True
+test/Tomato leaf yellow virus/fwa2013313115151.jpg,Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,Late blight,Late blight,False,True
+test/Tomato mold leaf/49%20Leafmold%20Bottom.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+test/Tomato mold leaf/50%20Leafmold%20Top.jpg,Leaf mold,Late blight,Late blight,Late blight,True,True
+test/Tomato mold leaf/black_leaf_mold_in_zina_tina.jpg,Leaf mold,Late blight,Healthy,Early blight,False,True
+test/Tomato mold leaf/dscn6689.jpg,Leaf mold,Early blight,Late blight,Late blight,True,True
+test/Tomato mold leaf/fungus-univ-of-minnesoeta.jpg,Leaf mold,Early blight,Late blight,Early blight,True,True

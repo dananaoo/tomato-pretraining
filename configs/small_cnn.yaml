@@ -1,0 +1,2 @@
+model: {arch: small_cnn, weights: null, num_classes: 10, freeze: none}
+final_fractions: [5, 10, 25, 100]   # baseline без доли 1%

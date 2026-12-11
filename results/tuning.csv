@@ -1,0 +1,27 @@
+run_name,mode,model,fraction,seed,lr,best_step,steps_trained,best_val_loss,val_acc,val_macro_f1,time_min,gpu,code_version
+tune_resnet_pre_frac10_lr3e-05,tune,resnet_pre,10,100,3e-05,4000,4800,0.14229,0.95885,0.94882,24.17,Tesla T4,0175df37
+tune_resnet_pre_frac10_lr0.0001,tune,resnet_pre,10,100,0.0001,500,1300,0.15798,0.9504,0.93725,6.54,Tesla T4,0175df37
+tune_resnet_pre_frac10_lr0.0003,tune,resnet_pre,10,100,0.0003,1000,1800,0.1189,0.96657,0.95822,9.16,Tesla T4,0175df37
+tune_resnet_pre_frac10_lr0.001,tune,resnet_pre,10,100,0.001,2800,3600,0.15581,0.96436,0.95159,18.1,Tesla T4,0175df37
+tune_resnet_pre_frac10_lr0.003,tune,resnet_pre,10,100,0.003,3100,3900,0.20356,0.95445,0.93699,19.31,Tesla T4,0175df37
+tune_resnet_pre_frac100_lr3e-05,tune,resnet_pre,100,100,3e-05,5100,5900,0.02165,0.99265,0.99147,29.25,Tesla T4,0175df37
+tune_resnet_pre_frac100_lr0.0001,tune,resnet_pre,100,100,0.0001,2500,3300,0.02393,0.99339,0.99072,15.75,Tesla T4,0175df37
+tune_resnet_pre_frac100_lr0.0003,tune,resnet_pre,100,100,0.0003,2700,3500,0.01755,0.99486,0.99328,16.71,Tesla T4,0175df37
+tune_resnet_pre_frac100_lr0.001,tune,resnet_pre,100,100,0.001,800,1600,0.06591,0.98053,0.97225,7.66,Tesla T4,0175df37
+tune_resnet_pre_frac100_lr0.003,tune,resnet_pre,100,100,0.003,1400,2200,0.08269,0.97171,0.96466,10.57,Tesla T4,0175df37
+tune_resnet_scratch_frac10_lr0.0001,tune,resnet_scratch,10,100,0.0001,800,1600,0.37143,0.89126,0.84843,8.53,Tesla T4,0175df37
+tune_resnet_scratch_frac10_lr0.0003,tune,resnet_scratch,10,100,0.0003,2300,3100,0.38596,0.90632,0.86833,16.72,Tesla T4,0175df37
+tune_resnet_scratch_frac10_lr0.001,tune,resnet_scratch,10,100,0.001,1900,2700,0.39942,0.90191,0.86089,14.6,Tesla T4,0175df37
+tune_resnet_scratch_frac10_lr0.003,tune,resnet_scratch,10,100,0.003,1500,2300,0.44419,0.88464,0.84703,12.3,Tesla T4,0175df37
+tune_resnet_scratch_frac100_lr0.0001,tune,resnet_scratch,100,100,0.0001,5600,6000,0.05298,0.98384,0.97992,31.52,Tesla T4,0175df37
+tune_resnet_scratch_frac100_lr0.0003,tune,resnet_scratch,100,100,0.0003,5700,6000,0.03568,0.98935,0.98652,31.09,Tesla T4,0175df37
+tune_resnet_scratch_frac100_lr0.001,tune,resnet_scratch,100,100,0.001,2800,3600,0.07538,0.97502,0.9698,18.57,Tesla T4,0175df37
+tune_resnet_scratch_frac100_lr0.003,tune,resnet_scratch,100,100,0.003,6000,6000,0.03128,0.98898,0.98664,31.26,Tesla T4,0175df37
+tune_small_cnn_frac10_lr0.0001,tune,small_cnn,10,100,0.0001,5600,6000,0.1993,0.946,0.92241,30.1,Tesla T4,0175df37
+tune_small_cnn_frac10_lr0.0003,tune,small_cnn,10,100,0.0003,5600,6000,0.11946,0.95849,0.94108,31.07,Tesla T4,0175df37
+tune_small_cnn_frac10_lr0.001,tune,small_cnn,10,100,0.001,5300,6000,0.09809,0.96767,0.9569,30.38,Tesla T4,0175df37
+tune_small_cnn_frac10_lr0.003,tune,small_cnn,10,100,0.003,1600,2400,0.19031,0.94048,0.92006,11.91,Tesla T4,0175df37
+tune_small_cnn_frac100_lr0.0001,tune,small_cnn,100,100,0.0001,6000,6000,0.17406,0.95408,0.93551,29.25,Tesla T4,0175df37
+tune_small_cnn_frac100_lr0.0003,tune,small_cnn,100,100,0.0003,6000,6000,0.0673,0.97979,0.97291,28.97,Tesla T4,0175df37
+tune_small_cnn_frac100_lr0.001,tune,small_cnn,100,100,0.001,5600,6000,0.03195,0.98935,0.98724,29.27,Tesla T4,0175df37
+tune_small_cnn_frac100_lr0.003,tune,small_cnn,100,100,0.003,6000,6000,0.02384,0.99155,0.99014,29.32,Tesla T4,0175df37

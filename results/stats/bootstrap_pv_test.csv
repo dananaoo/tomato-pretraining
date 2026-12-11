@@ -1,0 +1,14 @@
+fraction,model_a,model_b,f1_a,f1_b,delta,ci_low,ci_high,significant
+1,resnet_pre,resnet_scratch,0.626,0.461,0.165,0.1482,0.1803,True
+5,resnet_pre,resnet_scratch,0.9202,0.8031,0.1172,0.1044,0.1318,True
+5,resnet_pre,small_cnn,0.9202,0.9153,0.0049,-0.0046,0.0147,False
+5,resnet_scratch,small_cnn,0.8031,0.9153,-0.1123,-0.1253,-0.1004,True
+10,resnet_pre,resnet_scratch,0.945,0.8692,0.0758,0.0643,0.0883,True
+10,resnet_pre,small_cnn,0.945,0.9662,-0.0212,-0.0288,-0.0136,True
+10,resnet_scratch,small_cnn,0.8692,0.9662,-0.097,-0.1083,-0.0865,True
+25,resnet_pre,resnet_scratch,0.9683,0.9195,0.0488,0.0403,0.0579,True
+25,resnet_pre,small_cnn,0.9683,0.9748,-0.0065,-0.0129,0.0,False
+25,resnet_scratch,small_cnn,0.9195,0.9748,-0.0553,-0.0647,-0.0471,True
+100,resnet_pre,resnet_scratch,0.9891,0.9817,0.0074,0.0029,0.0123,True
+100,resnet_pre,small_cnn,0.9891,0.9854,0.0037,-0.0009,0.0087,False
+100,resnet_scratch,small_cnn,0.9817,0.9854,-0.0037,-0.0077,-0.0001,True
